@@ -1,0 +1,10 @@
+# binários
+arrayset
+particionar
+arraysequence
+*.o
+*.exe
+
+# sistema
+.DS_Store
+Thumbs.db
